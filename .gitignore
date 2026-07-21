@@ -1,0 +1,15 @@
+# IDE / Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Local env / Node
+node_modules/
+.env
+dist/
+build/
